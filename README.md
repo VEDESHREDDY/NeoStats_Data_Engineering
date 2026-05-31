@@ -1,5 +1,3 @@
-# NeoStats_Data_Engineering
-
 # NeoStats Data Engineering Assessment
 
 ## Candidate Information
